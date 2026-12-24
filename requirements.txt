@@ -1,0 +1,9 @@
+# CUDA PyTorch is required and should be installed separately to match your driver:
+#   https://pytorch.org/get-started/locally/
+torch>=2.3
+transformers>=4.51
+sentence-transformers>=5.0
+qdrant-client>=1.12
+pyarrow>=17
+Pillow>=10
+numpy<2

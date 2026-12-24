@@ -1,0 +1,26 @@
+# NEVER commit data, weights, vectors, images, or logs derived from datasets
+qdrant_data/
+data/
+datasets/
+*.parquet
+*.jsonl
+*.safetensors
+*.bin
+*.pt
+*.jpg
+*.jpeg
+*.png
+*.webp
+thumbs/
+*.log
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+site-packages/
+site-packages312/
+.DS_Store

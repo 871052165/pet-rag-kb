@@ -1,0 +1,23 @@
+Pet RAG KB — Third-Party Data & Model Notices
+=============================================
+
+This repository contains source code only. No datasets, model weights,
+vector stores, images, translations, or QA corpora are distributed here.
+
+Models (download separately, Apache-2.0):
+  * Qwen/Qwen3-VL-Embedding-2B   - Apache-2.0
+  * Qwen/Qwen3-Reranker-0.6B     - Apache-2.0
+  * Copyright (c) Alibaba Cloud / Qwen Team
+
+Datasets referenced by adapters.py (download separately, check upstream terms):
+  * humane-lab/PetQA             - CC BY-NC-ND 4.0 (non-commercial, no derivatives)
+  * Mxode/Chinese-QA-Agriculture_Forestry_Animal_Husbandry_Fishery - CC BY-SA 4.0
+  * mlfoundations-dev/stackexchange_pets - derived from StackExchange (CC BY-SA 4.0)
+  * SparkleDark/Everything_about_dogs - MIT
+
+The embedding loader uses the official script distributed with
+Qwen/Qwen3-VL-Embedding-2B (scripts/qwen3_vl_embedding.py); it is imported
+from the user's local model directory and is not redistributed in this repo.
+
+Redistributing indexed vector stores, translated QA pairs, case images, or
+sample outputs derived from PetQA is prohibited under CC BY-NC-ND 4.0.
